@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  push:
+    branches: [main, 'ci/**']
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  web:
+    name: Workspace (tipi, test, build)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npx tsc --noEmit
+      - run: npm run prova
+      - run: npm run build
+
+  launcher:
+    name: Launcher e Telefono (test Kotlin, APK di debug)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with: { distribution: temurin, java-version: 17, cache: gradle }
+      - run: ./gradlew testDebugUnitTest assembleDebug --no-daemon
+        working-directory: nativo/launcher-android
+
+  android:
+    name: App Android (APK di debug)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 22, cache: npm }
+      - run: npm ci && npm run build
+      - uses: actions/setup-java@v6
+        with: { distribution: temurin, java-version: 17, cache: gradle }
+      - run: ./gradlew assembleDebug --no-daemon
+        working-directory: nativo/android
+
+  macos:
+    name: App macOS (compilazione Swift)
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v7
+      - run: swift build -c release
+        working-directory: nativo/macos/Monos

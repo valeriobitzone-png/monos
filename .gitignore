@@ -5,3 +5,9 @@ dist
 *.tgz
 tsconfig.tsbuildinfo
 .atlas-cache
+.gradle
+nativo/*/build
+nativo/*/*/build
+local.properties
+.build
+nativo/macos/Monos/build

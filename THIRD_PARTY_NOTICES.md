@@ -14,3 +14,5 @@ Code dependencies: see `docs/sbom/`, `terze_parti/MANIFEST.md`, `src/ui/effetti/
 - Doto font: SIL Open Font License 1.1 (`public/fonts/Doto-OFL.txt`).
 - three.js: MIT.
 - Android launcher: AndroidX and Material Components (Apache 2.0), Vosk (Apache 2.0), JNA (Apache 2.0 or LGPL 2.1).
+
+- Gradle Wrapper (`gradlew`, `gradle/wrapper/`): Apache License 2.0, Copyright the Gradle authors.
