@@ -1,0 +1,26 @@
+{
+  "_nota": "Pelle dei MONOS: vetro liquido satinato (Valerio, 6 nov 2026). Trasparenza smerigliata con riflessi di luce che scivolano sulla superficie, colore della tuta nel vetro, nessuna luminosita propria. Una sola ricetta: il 3D dell'Ufficio usa anche `trasparenza`; il 2D, che disegna su sfondo trasparente, usa i parametri di superficie.",
+  "roughness": 0.3,
+  "clearcoat": 1.0,
+  "clearcoatRoughness": 0.08,
+  "sheen": 0.6,
+  "sheenRoughness": 0.4,
+  "sheenMix": 0.5,
+  "ior": 1.5,
+  "env": 2.0,
+  "emissive": 0.02,
+  "rim": {
+    "strength": 1.1,
+    "power": 2.2,
+    "whiten": 0.0
+  },
+  "halo": 0.5,
+  "trasparenza": {
+    "quanto": 0.85,
+    "spessore": 0.6,
+    "distanza": 0.6,
+    "speculare": 1.0,
+    "iridescenza": 0.25,
+    "schiarisci": 0.28
+  }
+}

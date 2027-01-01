@@ -1,0 +1,146 @@
+[
+ {
+  "id": "prod-radix-ui",
+  "npm": "radix-ui",
+  "versione": "1.8.1",
+  "categoria": "prodotto-attuale",
+  "descrizione": "Dipendenza grafica già nel prodotto, controllata alla versione installata.",
+  "usi": "interfaccia di Monos",
+  "stile": []
+ },
+ {
+  "id": "prod-vaul",
+  "npm": "vaul",
+  "versione": "1.1.2",
+  "categoria": "prodotto-attuale",
+  "descrizione": "Dipendenza grafica già nel prodotto, controllata alla versione installata.",
+  "usi": "interfaccia di Monos",
+  "stile": []
+ },
+ {
+  "id": "prod-cmdk",
+  "npm": "cmdk",
+  "versione": "1.1.1",
+  "categoria": "prodotto-attuale",
+  "descrizione": "Dipendenza grafica già nel prodotto, controllata alla versione installata.",
+  "usi": "interfaccia di Monos",
+  "stile": []
+ },
+ {
+  "id": "prod-sonner",
+  "npm": "sonner",
+  "versione": "2.0.8",
+  "categoria": "prodotto-attuale",
+  "descrizione": "Dipendenza grafica già nel prodotto, controllata alla versione installata.",
+  "usi": "interfaccia di Monos",
+  "stile": []
+ },
+ {
+  "id": "prod-embla-carousel-react",
+  "npm": "embla-carousel-react",
+  "versione": "8.6.0",
+  "categoria": "prodotto-attuale",
+  "descrizione": "Dipendenza grafica già nel prodotto, controllata alla versione installata.",
+  "usi": "interfaccia di Monos",
+  "stile": []
+ },
+ {
+  "id": "prod-input-otp",
+  "npm": "input-otp",
+  "versione": "1.5.0",
+  "categoria": "prodotto-attuale",
+  "descrizione": "Dipendenza grafica già nel prodotto, controllata alla versione installata.",
+  "usi": "interfaccia di Monos",
+  "stile": []
+ },
+ {
+  "id": "prod-react-day-picker",
+  "npm": "react-day-picker",
+  "versione": "10.0.2",
+  "categoria": "prodotto-attuale",
+  "descrizione": "Dipendenza grafica già nel prodotto, controllata alla versione installata.",
+  "usi": "interfaccia di Monos",
+  "stile": []
+ },
+ {
+  "id": "prod-react-resizable-panels",
+  "npm": "react-resizable-panels",
+  "versione": "4.18.1",
+  "categoria": "prodotto-attuale",
+  "descrizione": "Dipendenza grafica già nel prodotto, controllata alla versione installata.",
+  "usi": "interfaccia di Monos",
+  "stile": []
+ },
+ {
+  "id": "prod-tw-animate-css",
+  "npm": "tw-animate-css",
+  "versione": "1.4.0",
+  "categoria": "prodotto-attuale",
+  "descrizione": "Dipendenza grafica già nel prodotto, controllata alla versione installata.",
+  "usi": "interfaccia di Monos",
+  "stile": []
+ },
+ {
+  "id": "prod-clsx",
+  "npm": "clsx",
+  "versione": "2.1.1",
+  "categoria": "prodotto-attuale",
+  "descrizione": "Dipendenza grafica già nel prodotto, controllata alla versione installata.",
+  "usi": "interfaccia di Monos",
+  "stile": []
+ },
+ {
+  "id": "prod-tailwind-merge",
+  "npm": "tailwind-merge",
+  "versione": "3.7.0",
+  "categoria": "prodotto-attuale",
+  "descrizione": "Dipendenza grafica già nel prodotto, controllata alla versione installata.",
+  "usi": "interfaccia di Monos",
+  "stile": []
+ },
+ {
+  "id": "prod-border-beam",
+  "npm": "border-beam",
+  "versione": "1.4.1",
+  "categoria": "prodotto-attuale",
+  "descrizione": "Dipendenza grafica già nel prodotto, controllata alla versione installata.",
+  "usi": "interfaccia di Monos",
+  "stile": []
+ },
+ {
+  "id": "prod-thinking-orbs",
+  "npm": "thinking-orbs",
+  "versione": "0.3.2",
+  "categoria": "prodotto-attuale",
+  "descrizione": "Dipendenza grafica già nel prodotto, controllata alla versione installata.",
+  "usi": "interfaccia di Monos",
+  "stile": []
+ },
+ {
+  "id": "prod-liquid-gooey",
+  "npm": "liquid-gooey",
+  "versione": "0.2.2",
+  "categoria": "prodotto-attuale",
+  "descrizione": "Dipendenza grafica già nel prodotto, controllata alla versione installata.",
+  "usi": "interfaccia di Monos",
+  "stile": []
+ },
+ {
+  "id": "prod-img-fx",
+  "npm": "img-fx",
+  "versione": "0.5.1",
+  "categoria": "prodotto-attuale",
+  "descrizione": "Dipendenza grafica già nel prodotto, controllata alla versione installata.",
+  "usi": "interfaccia di Monos",
+  "stile": []
+ },
+ {
+  "id": "prod-three",
+  "npm": "three",
+  "versione": "0.187.0",
+  "categoria": "prodotto-attuale",
+  "descrizione": "Dipendenza grafica già nel prodotto, controllata alla versione installata.",
+  "usi": "interfaccia di Monos",
+  "stile": []
+ }
+]

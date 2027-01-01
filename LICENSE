@@ -1,0 +1,61 @@
+MONOS Proprietary Source-Available License
+Version 1.2
+
+Copyright (c) 2026 Valerio Falzone. All rights reserved.
+
+"Software" means everything in this repository that is original work of the
+copyright holder (third-party material, see section 4, is excluded): source code, native shells (macOS, Android), graphics,
+icons, characters ("Monos"), animations, layouts, themes, texts, documentation
+and the names MONO, MONOS and The Monos.
+
+1. WHAT YOU MAY DO
+   Any individual may, free of charge, download, install, build, run and use
+   the Software for their own personal, non-commercial use. You may copy the
+   Software only as far as needed to do this. Use by or for a company or other
+   organization, and any use in the course of paid work or business, is not
+   personal use and needs written permission.
+
+2. WHAT YOU MAY NOT DO
+   Without the prior written permission of the copyright holder you may not:
+   a) sell, resell, rent, lease or sublicense the Software or any part of it,
+      or charge any fee for access to it, including as a hosted or paid
+      service or as part of a paid product;
+   b) redistribute the Software or any part of it, in source or compiled form;
+   c) modify, adapt, translate, decompile, or create derivative works of the
+      Software, including its graphics, characters and user interface;
+   d) use its code, design or look and feel in another product or service;
+   e) use the Software to train, fine-tune or evaluate machine-learning models,
+      or to build a competing product;
+   f) remove or alter copyright, license or attribution notices;
+   g) use the names MONO, MONOS or The Monos, or the Monos characters, as a
+      name, logo or mark of any other product.
+
+3. LATER VERSIONS
+   The copyright holder may publish later versions under different terms. The
+   permissions above remain in force for the versions released under this
+   license, subject to section 6.
+
+4. THIRD-PARTY COMPONENTS
+   This license does NOT apply to third-party components. They remain under
+   their own licenses, listed in terze_parti/MANIFEST.md, docs/sbom/,
+   src/ui/effetti/NOTICE.md, public/monos/PROVENIENZA.txt,
+   THIRD_PARTY_NOTICES.md and the license files that accompany them. This
+   includes the third-party 3D base models and animation clips listed there.
+   Nothing here limits the rights those licenses give you over those
+   components.
+   If this repository is public on GitHub, the rights to view and fork it
+   that GitHub's Terms of Service grant to GitHub users also apply; this
+   license grants nothing beyond them.
+
+5. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. THE
+   COPYRIGHT HOLDER IS NOT LIABLE FOR ANY CLAIM OR DAMAGE ARISING FROM ITS USE.
+
+6. TERMINATION
+   Any breach of this license ends your rights under it immediately.
+
+7. LAW
+   This license is governed by Italian law. Courts of Rome have jurisdiction,
+   save for mandatory consumer protections.
+
+To ask for permission: valeriobitzone@gmail.com

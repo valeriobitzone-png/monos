@@ -1,0 +1,332 @@
+{
+ "v": 1,
+ "argomenti": [
+  {
+   "id": 0,
+   "nome": "Agente",
+   "icona": "gear",
+   "descrizione": "Skill, sub-agenti e plugin che il Mono ha a disposizione"
+  },
+  {
+   "id": 1,
+   "nome": "Codice e terminale",
+   "icona": "code",
+   "descrizione": "Eseguire comandi e script, usare git"
+  },
+  {
+   "id": 2,
+   "nome": "Rete e collegamenti",
+   "icona": "nodes",
+   "descrizione": "Server MCP, browser, servizi online"
+  },
+  {
+   "id": 3,
+   "nome": "File e documenti",
+   "icona": "layers",
+   "descrizione": "Leggere, scrivere e catturare ciò che sta sul Mac"
+  },
+  {
+   "id": 4,
+   "nome": "Modelli e ricerca",
+   "icona": "chip",
+   "descrizione": "Modelli di linguaggio e ricerca continua"
+  },
+  {
+   "id": 5,
+   "nome": "Creare in 3D",
+   "icona": "pen",
+   "descrizione": "CAD, da testo o foto a modello, codice che costruisce pezzi"
+  },
+  {
+   "id": 6,
+   "nome": "Vedere e riparare",
+   "icona": "eye",
+   "descrizione": "Tavolo 3D, controllo della geometria, ritocco delle mesh"
+  },
+  {
+   "id": 7,
+   "nome": "Scomporre e stampare",
+   "icona": "cube",
+   "descrizione": "Tagli, connettori, 3MF e slicer"
+  }
+ ],
+ "strumenti": [
+  {
+   "id": "three",
+   "argomento": 6,
+   "nome": "three.js",
+   "stato": "integrato",
+   "cosa": "Tavolo 3D, viste, sezione, esploso, selezione delle parti.",
+   "limite": "Legge .glb a file singolo; .gltf con file esterni va impacchettato prima.",
+   "licenza": "MIT"
+  },
+  {
+   "id": "gltf-transform",
+   "argomento": 6,
+   "nome": "glTF Transform + meshoptimizer",
+   "stato": "integrato",
+   "cosa": "Ottimizzazione e livelli di dettaglio del .glb.",
+   "limite": "Riduce i triangoli, non ripara una mesh aperta.",
+   "licenza": "MIT"
+  },
+  {
+   "id": "analisi",
+   "argomento": 6,
+   "nome": "Analisi della geometria",
+   "stato": "integrato",
+   "cosa": "Bordi aperti, sbalzi, spessori, controllo UV.",
+   "limite": "Stima su campioni: non sostituisce l’anteprima di Bambu Studio.",
+   "licenza": "MONOS"
+  },
+  {
+   "id": "manifold",
+   "argomento": 7,
+   "nome": "Manifold (manifold-3d)",
+   "stato": "integrato",
+   "cosa": "Tagli a piano e booleane che restano chiusi: ogni parte è stampabile.",
+   "limite": "Vuole una mesh chiusa e a tenuta. Una mesh da generatore va prima riparata.",
+   "licenza": "Apache-2.0"
+  },
+  {
+   "id": "connettori",
+   "argomento": 7,
+   "nome": "Connettori di stampa",
+   "stato": "integrato",
+   "cosa": "Spina con sede (perno e foro con gioco) e tassello separato.",
+   "limite": "Provati su forme semplici; su un modello organico vanno guardati nell’anteprima.",
+   "licenza": "MONOS"
+  },
+  {
+   "id": "disposizione",
+   "argomento": 7,
+   "nome": "Piatto Bambu Lab X2D",
+   "stato": "integrato",
+   "cosa": "Misure del piatto (256 × 256 × 260 mm con un ugello), controllo che ogni parte entri, disposizione sul piatto.",
+   "limite": "Le misure del piatto vanno confermate sul tuo profilo in Bambu Studio.",
+   "licenza": "MONOS"
+  },
+  {
+   "id": "3mf",
+   "argomento": 7,
+   "nome": "3MF standard (fflate)",
+   "stato": "integrato",
+   "cosa": "Un file con un oggetto per parte, in millimetri, già disposto.",
+   "limite": "Contiene la geometria, non i profili di stampa né i colori.",
+   "licenza": "MIT"
+  },
+  {
+   "id": "bambu-studio",
+   "argomento": 7,
+   "nome": "Bambu Studio",
+   "stato": "esterno",
+   "cosa": "Profili, supporti, anteprima delle fette e invio alla stampante: la stampa vera passa da qui.",
+   "limite": "Non è incorporato in MONOS (licenza): l’app Mac lo apre col file pronto. Apertura non ancora provata sul tuo Mac finché non la lanci.",
+   "licenza": "AGPL-3.0",
+   "operazioni": [
+    {
+     "id": "apri-3mf",
+     "descrizione": "Apre un pacchetto 3MF nello slicer. Non slicia e non invia alla stampante",
+     "livello": "scrittura-cartella-lavoro"
+    }
+   ]
+  },
+  {
+   "id": "bambu-taglio",
+   "argomento": 7,
+   "nome": "Strumento Taglio di Bambu Studio",
+   "stato": "esterno",
+   "cosa": "Tagli con perno, tassello, incastro o coda di rondine direttamente nello slicer.",
+   "limite": "Si usa dentro Bambu Studio: serve se vuoi un connettore diverso dai due di MONOS.",
+   "licenza": "AGPL-3.0"
+  },
+  {
+   "id": "stampante",
+   "argomento": 2,
+   "nome": "Stampante Bambu Lab X2D",
+   "stato": "previsto",
+   "cosa": "Invio diretto del lavoro e stato della stampa.",
+   "limite": "MONOS non parla con la stampante: si invia da Bambu Studio.",
+   "licenza": "Prodotto Bambu Lab"
+  },
+  {
+   "id": "meshy",
+   "argomento": 5,
+   "nome": "Meshy",
+   "stato": "non-verificato",
+   "cosa": "Da testo o da foto a modello 3D (anteprima poi texture).",
+   "limite": "La richiesta è pronta, ma serve una tua chiave e non è mai stata provata. Le mesh generate spesso non sono chiuse.",
+   "licenza": "Servizio a pagamento",
+   "operazioni": [
+    {
+     "id": "genera",
+     "descrizione": "Genera un modello da testo o immagine",
+     "livello": "esecuzione"
+    }
+   ]
+  },
+  {
+   "id": "tripo",
+   "argomento": 5,
+   "nome": "Tripo",
+   "stato": "non-verificato",
+   "cosa": "Da testo o da foto a modello 3D.",
+   "limite": "Come Meshy: richiesta pronta, nessuna prova con la chiave vera.",
+   "licenza": "Servizio a pagamento"
+  },
+  {
+   "id": "build123d",
+   "argomento": 5,
+   "nome": "Modello da codice (build123d)",
+   "stato": "esterno",
+   "cosa": "Descrivi l’oggetto e il codice lo costruisce con misure esatte: la strada giusta per pezzi meccanici.",
+   "limite": "Gira su un computer con Python, chiesto a un MONOS in chat. L’abilità /render vista in Claude Code è un progetto giovane: la usiamo come idea, non come dipendenza.",
+   "licenza": "Apache-2.0"
+  },
+  {
+   "id": "blender",
+   "argomento": 6,
+   "nome": "Blender",
+   "stato": "esterno",
+   "cosa": "Riparazione e ritocco di mesh difficili, tramite il collegamento Blender già installato.",
+   "limite": "Programma a parte: non si incorpora, si pilota.",
+   "licenza": "GPL-3.0",
+   "operazioni": [
+    {
+     "id": "info",
+     "descrizione": "Legge un modello: triangoli, ingombro, mesh chiusa o no",
+     "livello": "lettura"
+    },
+    {
+     "id": "converti",
+     "descrizione": "Converte tra GLB, OBJ, STL, FBX",
+     "livello": "scrittura-cartella-lavoro"
+    }
+   ]
+  },
+  {
+   "id": "fusion",
+   "argomento": 5,
+   "nome": "Autodesk Fusion",
+   "stato": "esterno",
+   "cosa": "CAD parametrico per pezzi meccanici: esploso automatico o manuale per asse, animazione di montaggio, assistente AI che genera geometria modificabile.",
+   "limite": "Programma a parte, non incorporabile. MONOS lo usa come riferimento (l’esploso per asse dello Studio nasce da qui) e riceve file STEP/STL/glb esportati.",
+   "licenza": "Prodotto Autodesk (uso personale gratuito, limiti)"
+  },
+  {
+   "id": "tinkercad",
+   "argomento": 5,
+   "nome": "Tinkercad",
+   "stato": "esterno",
+   "cosa": "Modellazione da browser per principianti: solidi e fori combinati, export STL, OBJ e glTF.",
+   "limite": "Adatto a forme semplici; non si pilota da MONOS: si apre l’export nello Studio.",
+   "licenza": "Servizio Autodesk gratuito"
+  },
+  {
+   "id": "xr",
+   "argomento": 6,
+   "nome": "Visore (WebXR, Quest 3)",
+   "stato": "non-verificato",
+   "cosa": "Il modello sul tavolo, afferrato con le mani.",
+   "limite": "Scritto, mai provato su un visore.",
+   "licenza": "MONOS"
+  },
+  {
+   "id": "freecad",
+   "argomento": 5,
+   "nome": "FreeCAD",
+   "stato": "esterno",
+   "cosa": "brew install --cask freecad",
+   "licenza": "LGPL-2.1+",
+   "operazioni": [
+    {
+     "id": "step",
+     "descrizione": "Legge un file STEP: volume, ingombro, validità; restituisce anche la mesh STL",
+     "livello": "scrittura-cartella-lavoro"
+    }
+   ]
+  },
+  {
+   "id": "openscad",
+   "argomento": 5,
+   "nome": "OpenSCAD",
+   "stato": "esterno",
+   "cosa": "brew install --cask openscad@snapshot",
+   "licenza": "GPL-2.0+ (programma esterno)",
+   "limite": "Nessun codice OpenSCAD viene incluso in Monos: solo eventuale uso come programma esterno.",
+   "operazioni": [
+    {
+     "id": "renderizza",
+     "descrizione": "Compila un sorgente .scad in una mesh STL (non può leggere altri file)",
+     "livello": "scrittura-cartella-lavoro"
+    }
+   ]
+  },
+  {
+   "id": "godot",
+   "argomento": 6,
+   "nome": "Godot",
+   "stato": "esterno",
+   "cosa": "brew install --cask godot",
+   "licenza": "MIT",
+   "operazioni": [
+    {
+     "id": "importa",
+     "descrizione": "Importa un .glb in un progetto temporaneo senza finestra e conta mesh e triangoli",
+     "livello": "scrittura-cartella-lavoro"
+    }
+   ]
+  },
+  {
+   "id": "ambro",
+   "argomento": 4,
+   "nome": "AmBro — Cognitive Core",
+   "stato": "esterno",
+   "cosa": "Gira sull’SSD AMBRO a cicli di ricerca: Monos lo legge, non lo contiene né lo comanda",
+   "licenza": "Progetto proprio dell'utente",
+   "operazioni": [
+    {
+     "id": "stato",
+     "descrizione": "Legge battito e ultimo ciclo di ricerca del Cognitive Core (sola lettura)",
+     "livello": "lettura"
+    },
+    {
+     "id": "ultimo-report",
+     "descrizione": "Legge l’ultimo rapporto in italiano scritto dal Core",
+     "livello": "lettura"
+    }
+   ]
+  },
+  {
+   "id": "browser-app",
+   "argomento": 2,
+   "nome": "Browser dell’app",
+   "stato": "integrato",
+   "cosa": "Apre un indirizzo sicuro e legge la pagina in una finestra dell’app, su richiesta.",
+   "limite": "Solo indirizzi http/https verificati; nessun accesso alle tue sessioni di Chrome."
+  },
+  {
+   "id": "apri-app",
+   "argomento": 3,
+   "nome": "Apri app e indirizzi",
+   "stato": "integrato",
+   "cosa": "Apre una delle app dell’elenco chiuso (Safari, Finder, Terminal, Xcode…) o un indirizzo.",
+   "limite": "Scorrere e scrivere dentro altre app richiede il permesso Accessibilità e non è ancora fatto."
+  },
+  {
+   "id": "cattura-schermo",
+   "argomento": 3,
+   "nome": "Cattura schermo locale",
+   "stato": "integrato",
+   "cosa": "Una schermata, solo su richiesta e dopo il tuo consenso; il JPEG non viene scritto su disco.",
+   "limite": "Serve il permesso «Registrazione schermo» di macOS."
+  },
+  {
+   "id": "specchio-finestre",
+   "argomento": 3,
+   "nome": "Finestre del Mac sul tavolo",
+   "stato": "integrato",
+   "cosa": "Le finestre aperte compaiono come schermi sul tavolo dell’Ufficio; un tocco porta avanti l’app vera.",
+   "limite": "Le miniature vive richiedono «Registrazione schermo»; senza, si vede solo il nome dell’app."
+  }
+ ]
+}

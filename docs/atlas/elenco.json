@@ -1,0 +1,228 @@
+[
+ {
+  "id": "border-beam",
+  "npm": "border-beam",
+  "categoria": "visual-effects",
+  "descrizione": "Bordi luminosi animati attorno a un elemento: segnala una sola cosa che aspetta l'utente o un'attività lunga.",
+  "usi": "stato di attesa, focus su un'azione, caricamento lungo",
+  "stile": [
+   "glass",
+   "neon",
+   "dark"
+  ]
+ },
+ {
+  "id": "thinking-orbs",
+  "npm": "thinking-orbs",
+  "categoria": "agent-status",
+  "descrizione": "Sfere animate per gli stati pensa, cerca, ascolta dell'agente.",
+  "usi": "indicatore di attività dell'agente",
+  "stile": [
+   "glass",
+   "minimal"
+  ]
+ },
+ {
+  "id": "bot-avatars",
+  "npm": "bot-avatars",
+  "categoria": "agent-status",
+  "descrizione": "Avatar di agenti con stati.",
+  "usi": "avatar agente",
+  "stile": [
+   "flat"
+  ]
+ },
+ {
+  "id": "liquid-gooey",
+  "npm": "liquid-gooey",
+  "categoria": "visual-effects",
+  "descrizione": "Menu e gruppi che si fondono come liquido, da usare con sobrietà.",
+  "usi": "menu radiale, gruppi di azioni",
+  "stile": [
+   "glass",
+   "neon"
+  ]
+ },
+ {
+  "id": "voice-glow",
+  "npm": "voice-glow",
+  "categoria": "voice",
+  "descrizione": "Bagliore reattivo per l'ingresso vocale e la trascrizione.",
+  "usi": "pulsante microfono, feedback voce",
+  "stile": [
+   "glass",
+   "neon"
+  ]
+ },
+ {
+  "id": "metal-fx",
+  "npm": "metal-fx",
+  "categoria": "visual-effects",
+  "descrizione": "Pulsanti e badge in metallo satinato.",
+  "usi": "pulsante premium, badge",
+  "stile": [
+   "metal",
+   "industrial"
+  ]
+ },
+ {
+  "id": "img-fx",
+  "npm": "img-fx",
+  "categoria": "visual-effects",
+  "descrizione": "Rivelazione di immagini generate con effetto WebGL (richiede three).",
+  "usi": "reveal di immagini",
+  "stile": [
+   "glass"
+  ]
+ },
+ {
+  "id": "uplot",
+  "npm": "uplot",
+  "categoria": "chart",
+  "descrizione": "Grafici a serie temporali veloci, senza dipendenze.",
+  "usi": "grafico a linee con molti dati",
+  "stile": [
+   "minimal"
+  ]
+ },
+ {
+  "id": "roughjs",
+  "npm": "roughjs",
+  "categoria": "diagram",
+  "descrizione": "Tratti disegnati a mano per schemi e illustrazioni.",
+  "usi": "schizzi, diagrammi informali",
+  "stile": [
+   "editorial"
+  ]
+ },
+ {
+  "id": "tanstack-table",
+  "npm": "@tanstack/react-table",
+  "categoria": "data-table",
+  "descrizione": "Tabelle senza stile (headless): ordinamento, filtri, colonne.",
+  "usi": "tabella interattiva",
+  "stile": [
+   "minimal"
+  ]
+ },
+ {
+  "id": "konva",
+  "npm": "konva",
+  "categoria": "canvas",
+  "descrizione": "Motore canvas 2D per elementi trascinabili.",
+  "usi": "canvas 2D con drag e drop",
+  "stile": [
+   "minimal"
+  ]
+ },
+ {
+  "id": "react-konva",
+  "npm": "react-konva",
+  "categoria": "canvas",
+  "descrizione": "Legame React per Konva.",
+  "usi": "canvas 2D dichiarativo",
+  "stile": [
+   "minimal"
+  ]
+ },
+ {
+  "id": "tabler-icons-react",
+  "npm": "@tabler/icons-react",
+  "categoria": "icons",
+  "descrizione": "Icone Tabler per React (sostituto MIT di lucide-react).",
+  "usi": "icone dell'interfaccia",
+  "stile": [
+   "minimal"
+  ]
+ },
+ {
+  "id": "assistant-ui-generative-ui",
+  "npm": "@assistant-ui/generative-ui",
+  "categoria": "chat-runtime",
+  "descrizione": "Vocabolario di widget dichiarativi in JSON per la chat.",
+  "usi": "interfacce dentro i messaggi",
+  "stile": [
+   "minimal"
+  ]
+ },
+ {
+  "id": "assistant-ui-generative-frame",
+  "npm": "@assistant-ui/generative-frame",
+  "categoria": "chat-runtime",
+  "descrizione": "Cornice isolata per widget generativi.",
+  "usi": "widget in cornice sicura",
+  "stile": [
+   "minimal"
+  ]
+ },
+ {
+  "id": "recharts",
+  "npm": "recharts",
+  "categoria": "chart",
+  "descrizione": "Grafici dichiarativi per React.",
+  "usi": "grafico a barre e linee",
+  "stile": [
+   "minimal"
+  ]
+ },
+ {
+  "id": "xyflow-react",
+  "npm": "@xyflow/react",
+  "categoria": "diagram",
+  "descrizione": "Diagrammi a nodi e collegamenti editabili (React Flow).",
+  "usi": "flusso con nodi cliccabili",
+  "stile": [
+   "minimal"
+  ]
+ },
+ {
+  "id": "motion",
+  "npm": "motion",
+  "categoria": "motion",
+  "descrizione": "Libreria di animazione per React e JS.",
+  "usi": "transizioni e gesti",
+  "stile": [
+   "minimal"
+  ]
+ },
+ {
+  "id": "mermaid",
+  "npm": "mermaid",
+  "categoria": "diagram",
+  "descrizione": "Diagrammi da testo.",
+  "usi": "flusso, sequenza",
+  "stile": [
+   "minimal"
+  ]
+ },
+ {
+  "id": "motionforge",
+  "npm": "motionforge",
+  "categoria": "motion-video",
+  "descrizione": "Video e motion graphics con React, deterministici fotogramma per fotogramma (alternativa a Remotion).",
+  "usi": "filmati dimostrativi, animazioni generate dal codice",
+  "stile": [
+   "cinematic"
+  ]
+ },
+ {
+  "id": "motion-canvas-core",
+  "npm": "@motion-canvas/core",
+  "categoria": "motion-video",
+  "descrizione": "Nucleo di Motion Canvas: animazioni 2D da TypeScript con anteprima.",
+  "usi": "animazioni 2D e spiegazioni animate",
+  "stile": [
+   "editorial"
+  ]
+ },
+ {
+  "id": "motion-canvas-2d",
+  "npm": "@motion-canvas/2d",
+  "categoria": "motion-video",
+  "descrizione": "Renderer 2D predefinito di Motion Canvas.",
+  "usi": "animazioni 2D",
+  "stile": [
+   "editorial"
+  ]
+ }
+]

@@ -1,0 +1,83 @@
+{
+ "versione": 1,
+ "suoni": {
+  "tocco": {
+   "vibra": [
+    8
+   ]
+  },
+  "consenso": {
+   "vibra": [
+    14,
+    40,
+    14
+   ]
+  },
+  "rifiuto": {
+   "vibra": [
+    35
+   ]
+  },
+  "richiesta": {
+   "vibra": [
+    20,
+    60,
+    20
+   ]
+  },
+  "errore": {
+   "vibra": [
+    40,
+    40,
+    40
+   ]
+  },
+  "ciao": {
+   "vibra": [
+    10,
+    50,
+    10,
+    50,
+    20
+   ]
+  },
+  "apri": {
+   "vibra": [
+    6
+   ]
+  },
+  "stanza": {
+   "vibra": [
+    8,
+    30,
+    8
+   ]
+  },
+  "notifica": {
+   "vibra": [
+    14,
+    50,
+    14
+   ]
+  },
+  "sveglia": {
+   "vibra": [
+    40,
+    80,
+    40,
+    80,
+    40,
+    80,
+    60
+   ]
+  },
+  "batteria": {
+   "vibra": [
+    30,
+    60,
+    30,
+    60
+   ]
+  }
+ }
+}

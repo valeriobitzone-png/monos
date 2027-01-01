@@ -1,0 +1,100 @@
+"""Prova delle parti nuove: Home, Inbox, Studio, Progetti (3 viste + Team), ricerca, contesto, chat con allegato, editor MONOS. Richiede vite preview su 4174 e finto_hermes su 8642 (chiave prova123)."""
+import json, os
+from playwright.sync_api import sync_playwright
+SEME = json.dumps([{"id":"m-a","nome":"Prova A","tuta":"#0B55F0","occhi":"naturale","carattere":"Calmo","collegamento":"hermes"},{"id":"m-b","nome":"Prova B","tuta":"#12A86B","occhi":"felice","carattere":"Curioso","collegamento":"hermes"}])
+err=[]; ok=[]
+def verifica(nome, cond):
+    ok.append((nome, bool(cond))); print(('OK  ' if cond else 'KO  ')+nome)
+os.makedirs('prove/schermate', exist_ok=True)
+with sync_playwright() as p:
+    b = p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist'])
+    ctx = b.new_context(viewport={'width':1440,'height':900})
+    ctx.add_init_script(f"localStorage.setItem('mono.monos.v1', {json.dumps(SEME)}); localStorage.setItem('mono.ws.impostazioni.v1', JSON.stringify({{tema:'chiaro',introduzione:false,suoni:false,vibrazioni:false,url:'http://127.0.0.1:8642'}})); sessionStorage.setItem('mono.ws.chiave.v1','prova123');")
+    pg = ctx.new_page(); pg.on('pageerror', lambda e: err.append(str(e))); pg.on('console', lambda m: err.append(m.text) if m.type=='error' else None)
+    pg.goto('http://127.0.0.1:4174/'); pg.wait_for_timeout(1800)
+    pg.screenshot(path='prove/schermate/n_oggi.png')
+    verifica('Home: briefing con numeri veri', 'aspett' in pg.locator('main').inner_text().lower())
+    verifica('Home: campo per scrivere al primo MONOS', pg.get_by_label('Scrivi a Prova A').count()==1)
+    verifica('barra: voce Inbox, niente Approvazioni', pg.locator('aside').get_by_text('Inbox').count()>=1 and pg.locator('aside').get_by_text('Approvazioni').count()==0)
+    # Inbox
+    pg.locator('aside').get_by_role('button', name='Inbox').first.click(); pg.wait_for_timeout(500)
+    chips = pg.get_by_role('radiogroup', name='Categoria').inner_text() if pg.get_by_role('radiogroup', name='Categoria').count() else pg.locator('main').inner_text()
+    for c in ['Approvazioni','Blocchi','Revisioni','Risultati','Messaggi','Avvisi']: verifica(f'Inbox: categoria {c}', c in chips)
+    pg.get_by_role('radio', name='Blocchi').click(); pg.wait_for_timeout(300)
+    verifica('Inbox: Blocchi vuoto dice la verità', 'Nessun MONOS fermo' in pg.locator('main').inner_text())
+    pg.screenshot(path='prove/schermate/n_inbox.png')
+    # Studio
+    pg.locator('aside').get_by_role('button', name='Studio').first.click(); pg.wait_for_timeout(400)
+    pg.get_by_role('button', name='Documenti e file').click(); pg.wait_for_timeout(300)
+    verifica('Studio: non è più il segnaposto', 'non c\'è ancora' not in pg.locator('main').inner_text())
+    pg.locator('main').get_by_role('button', name='Nuovo', exact=True).first.click(); pg.wait_for_timeout(400)
+    pg.get_by_label('Contenuto').fill('Prima riga del documento'); pg.wait_for_timeout(1000)
+    pg.get_by_label('Contenuto').fill('Seconda stesura del documento'); pg.wait_for_timeout(1000)
+    verifica('Studio: una versione salvata', 'Versioni · 1' in pg.locator('main').inner_text())
+    pg.get_by_role('button', name='Versioni · 1').click(); pg.wait_for_timeout(300)
+    pg.screenshot(path='prove/schermate/n_studio.png')
+    pg.get_by_role('button', name='Ripristina').click(); pg.wait_for_timeout(400)
+    verifica('Studio: ripristino', pg.get_by_label('Contenuto').input_value()=='Prima riga del documento')
+    pg.get_by_role('button', name='Schermo intero').click(); pg.wait_for_timeout(300)
+    verifica('Studio: schermo intero', pg.get_by_role('button', name='Esci').count()==1)
+    pg.get_by_role('button', name='Esci').click()
+    # file importato
+    open('/tmp/nota.md','w').write('# Titolo\nSpesa del mese'); 
+    pg.locator('input[type=file]').first.set_input_files('/tmp/nota.md'); pg.wait_for_timeout(600)
+    verifica('Studio: file importato nell\'elenco', pg.locator('ul[aria-label=Artefatti]').get_by_text('nota.md').count()==1)
+    # Chiedi a -> chat con bozza
+    pg.get_by_role('button', name='Chiedi a Prova A').first.click() if pg.get_by_role('button', name='Chiedi a Prova A').count() else None
+    pg.wait_for_timeout(600)
+    verifica('Studio → Chat: il testo è nel campo, non inviato', 'Spesa del mese' in pg.locator('#messaggio').input_value() or 'Lavora su' in pg.locator('#messaggio').input_value())
+    pg.screenshot(path='prove/schermate/n_chat_bozza.png')
+    # chat: allegato
+    open('/tmp/a.txt','w').write('contenuto allegato')
+    pg.locator('input[type=file]:not([capture])').first.set_input_files('/tmp/a.txt'); pg.wait_for_timeout(400)
+    verifica('Chat: allegato come chip', pg.get_by_role('list', name='Allegati').get_by_text('a.txt').count()==1)
+    verifica('Chat: tasto foto presente', pg.get_by_label('Scatta o scegli una foto').count()==1)
+    # Ricerca
+    pg.keyboard.press('Control+k'); pg.wait_for_timeout(300)
+    pg.get_by_placeholder('Cerca MONOS, chat, progetti, file').fill('prova b'); pg.wait_for_timeout(300)
+    verifica('Ricerca: trova il MONOS', pg.get_by_role('dialog').get_by_text('Prova B').count()>=1)
+    pg.screenshot(path='prove/schermate/n_ricerca.png')
+    pg.keyboard.press('Escape')
+    # Progetti
+    pg.locator('aside').get_by_role('button', name='Progetti').first.click(); pg.wait_for_timeout(400)
+    pg.get_by_text('Progetto di prova 2').first.click(); pg.wait_for_timeout(400)
+    pg.get_by_role('tab', name='Board').click(); pg.wait_for_timeout(300)
+    t = pg.locator('main').inner_text()
+    verifica('Progetti: board con 3 colonne', all(x in t for x in ['Da fare','In corso','Fatto']))
+    verifica('Progetti: lavoro in attesa di un altro', 'Aspetta Lavoro di prova C' in t)
+    pg.screenshot(path='prove/schermate/n_board.png')
+    pg.get_by_role('tab', name='Timeline').click(); pg.wait_for_timeout(300)
+    pg.screenshot(path='prove/schermate/n_timeline.png')
+    pg.get_by_role('tab', name='Team').click(); pg.wait_for_timeout(300)
+    verifica('Progetti: Team con passaggio di consegna', 'Poi passa a' in pg.locator('main').inner_text())
+    # Contesto
+    pg.get_by_role('button', name='Apri il contesto').click(); pg.wait_for_timeout(400)
+    verifica('Contesto: colonna a destra', pg.get_by_label('Contesto', exact=True).count()>=1)
+    pg.screenshot(path='prove/schermate/n_contesto.png')
+    # Editor MONOS
+    pg.locator('aside').get_by_role('button', name='Chat').first.click(); pg.wait_for_timeout(300)
+    pg.locator('aside').get_by_role('button', name='Prova A').first.click(); pg.wait_for_timeout(400)
+    pg.get_by_role('button', name='Modifica', exact=True).first.click()
+    pg.wait_for_timeout(400)
+    if pg.get_by_role('tab', name='Intelligenza').count():
+        pg.get_by_role('tab', name='Intelligenza').click(); pg.wait_for_timeout(300)
+        verifica('Editor: Intelligenza con istruzioni e autonomia', pg.get_by_label('Istruzioni').count()==1 and 'Chiede a ogni passo' in pg.locator('body').inner_text())
+        pg.screenshot(path='prove/schermate/n_editor.png')
+    else: verifica('Editor: schede Aspetto/Intelligenza', False)
+    ctx.close()
+    # telefono
+    ctx2 = b.new_context(viewport={'width':390,'height':844}, has_touch=True, is_mobile=True)
+    ctx2.add_init_script(f"localStorage.setItem('mono.monos.v1', {json.dumps(SEME)}); localStorage.setItem('mono.ws.impostazioni.v1', JSON.stringify({{tema:'chiaro',introduzione:false,suoni:false,vibrazioni:false}}));")
+    t2 = ctx2.new_page(); t2.on('pageerror', lambda e: err.append('tel: '+str(e)))
+    t2.goto('http://127.0.0.1:4174/'); t2.wait_for_timeout(1500)
+    t2.screenshot(path='prove/schermate/n_tel_oggi.png')
+    t2.get_by_role('button', name='Cerca').click(); t2.wait_for_timeout(300); t2.screenshot(path='prove/schermate/n_tel_ricerca.png'); t2.keyboard.press('Escape')
+    t2.get_by_role('button', name='Altro').click(); t2.wait_for_timeout(300); t2.screenshot(path='prove/schermate/n_tel_altro.png')
+    ow = t2.evaluate("document.documentElement.scrollWidth - window.innerWidth")
+    verifica('Telefono: nessuno scorrimento orizzontale', ow<=0)
+    b.close()
+print('errori pagina:', [e for e in err if 'favicon' not in e] or 'nessuno')
+print('RISULTATO', sum(1 for _,c in ok if c), '/', len(ok))

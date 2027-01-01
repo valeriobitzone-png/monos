@@ -1,0 +1,10 @@
+<resources>
+    <!-- Android 10 e oltre: l'app non si lascia scurire a forza dal sistema (il tema lo decide MONOS) -->
+    <style name="Theme.Monos" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:statusBarColor">#f6f7fa</item>
+        <item name="android:navigationBarColor">#f6f7fa</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="android:windowBackground">#f6f7fa</item>
+    </style>
+</resources>

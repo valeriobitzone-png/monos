@@ -1,0 +1,89 @@
+/* Token del Workspace, coerenti con l'Ufficio 3D: chiaro e luminoso di base, scuro a scelta, sempre vetro liquido morbido.
+   Nei componenti non compaiono esadecimali: solo queste variabili. I valori cambiano con html[data-tema]. */
+:root {
+  --t-fondo: #eceef1;
+  --t-vetro: rgb(255 255 255 / 0.5);
+  --t-vetro-2: rgb(255 255 255 / 0.72);
+  --t-bordo: rgb(255 255 255 / 0.85);
+  --t-linea: rgb(11 16 32 / 0.12);
+  --t-bordo-forte: rgb(11 16 32 / 0.4);
+  --t-testo: #0b1020;
+  --t-testo-2: #4a5470;
+  --t-primario: #0b1020;
+  --t-su-primario: #f8f9fb;
+  --t-accento: #565e6b;
+  --t-sec: #b9bfc9;
+  --t-sec-rgb: 185 191 201;
+  --t-lilla: #6d56b4;
+  --t-lilla-velo: rgb(155 134 212 / 0.2);
+  --t-errore: #b3261e;
+  --t-errore-velo: rgb(255 107 107 / 0.14);
+  --t-ok: #1c7a45;
+  --t-ok-velo: rgb(60 190 120 / 0.16);
+  --t-vetro-da: rgb(255 255 255 / 0.78);
+  --t-vetro-a: rgb(255 255 255 / 0.42);
+  --t-riflesso: rgb(255 255 255 / 1);
+  --t-riflesso-2: rgb(255 255 255 / 0.5);
+  --t-bagliore: rgb(255 255 255 / 0.45);
+  --t-luce: rgb(255 255 255 / 0.6);
+  --t-striscia: rgb(255 255 255 / 0.55);
+  --t-striscia-2: rgb(255 255 255 / 0.2);
+  --t-ombra: 0 12px 36px rgb(30 34 42 / 0.13);
+  --t-superficie: rgb(255 255 255 / 0.88);
+  --radius: 0.75rem;
+  --t-sfondo:
+    radial-gradient(60% 55% at 78% 22%, rgb(255 255 255 / 0.7), transparent 70%),
+    radial-gradient(55% 55% at 12% 88%, rgb(var(--t-sec-rgb) / 0.35), transparent 70%),
+    linear-gradient(180deg, #f5f6f8 0%, #e4e7eb 100%);
+  color-scheme: light;
+}
+:root[data-tema="scuro"] {
+  --t-fondo: #0b1020;
+  --t-vetro: rgb(255 255 255 / 0.08);
+  --t-vetro-2: rgb(255 255 255 / 0.14);
+  --t-bordo: rgb(255 255 255 / 0.2);
+  --t-linea: rgb(255 255 255 / 0.14);
+  --t-bordo-forte: rgb(255 255 255 / 0.5);
+  --t-testo: #f2f5fa;
+  --t-testo-2: #aeb7c9;
+  --t-primario: #f8f9fb;
+  --t-su-primario: #0b1020;
+  --t-accento: #f4f6fa;
+  --t-sec: #ffffff;
+  --t-sec-rgb: 255 255 255;
+  --t-lilla: #b7a6ee;
+  --t-lilla-velo: rgb(155 134 212 / 0.2);
+  --t-errore: #ff8f87;
+  --t-errore-velo: rgb(255 107 107 / 0.14);
+  --t-ok: #7be0a0;
+  --t-ok-velo: rgb(123 224 160 / 0.14);
+  --t-vetro-da: rgb(255 255 255 / 0.14);
+  --t-vetro-a: rgb(255 255 255 / 0.05);
+  --t-riflesso: rgb(255 255 255 / 0.34);
+  --t-riflesso-2: rgb(255 255 255 / 0.12);
+  --t-bagliore: rgb(255 255 255 / 0.05);
+  --t-luce: rgb(255 255 255 / 0.14);
+  --t-striscia: rgb(255 255 255 / 0.2);
+  --t-striscia-2: rgb(255 255 255 / 0.05);
+  --t-ombra: 0 18px 50px rgb(0 0 0 / 0.35);
+  --t-superficie: rgb(22 29 54 / 0.9);
+  --t-sfondo:
+    radial-gradient(60% 55% at 72% 30%, rgb(255 255 255 / 0.08), transparent 70%),
+    radial-gradient(50% 50% at 15% 90%, rgb(255 255 255 / 0.05), transparent 70%),
+    linear-gradient(180deg, #0e1530 0%, #0b1020 55%, #070b17 100%);
+  color-scheme: dark;
+}
+
+/* Colore secondario scelto da Valerio (Impostazioni → Aspetto). «argento» = i token del tema, senza override. Cambia solo qui, in un posto. */
+:root[data-sec="viola"] { --t-accento: #6d56b4; --t-sec: #b7a6ee; --t-sec-rgb: 155 134 212; --t-lilla: #6d56b4; --t-lilla-velo: rgb(155 134 212 / 0.2); }
+:root[data-tema="scuro"][data-sec="viola"] { --t-accento: #c4b6f2; --t-sec: #b7a6ee; --t-sec-rgb: 183 166 238; --t-lilla: #c4b6f2; --t-lilla-velo: rgb(183 166 238 / 0.2); }
+:root[data-sec="oro"] { --t-accento: #86600f; --t-sec: #e0b957; --t-sec-rgb: 224 185 87; --t-lilla: #86600f; --t-lilla-velo: rgb(224 185 87 / 0.2); }
+:root[data-tema="scuro"][data-sec="oro"] { --t-accento: #eccb7a; --t-sec: #e8c36a; --t-sec-rgb: 232 195 106; --t-lilla: #eccb7a; --t-lilla-velo: rgb(232 195 106 / 0.2); }
+:root[data-sec="azzurro"] { --t-accento: #08709a; --t-sec: #39d6ff; --t-sec-rgb: 57 214 255; --t-lilla: #08709a; --t-lilla-velo: rgb(57 214 255 / 0.2); }
+:root[data-tema="scuro"][data-sec="azzurro"] { --t-accento: #39d6ff; --t-sec: #39d6ff; --t-sec-rgb: 57 214 255; --t-lilla: #39d6ff; --t-lilla-velo: rgb(57 214 255 / 0.2); }
+:root[data-sec="bronzo"] { --t-accento: #8a5a2b; --t-sec: #c98b4f; --t-sec-rgb: 201 139 79; --t-lilla: #8a5a2b; --t-lilla-velo: rgb(201 139 79 / 0.2); }
+:root[data-tema="scuro"][data-sec="bronzo"] { --t-accento: #e3ad7a; --t-sec: #d89a5e; --t-sec-rgb: 216 154 94; --t-lilla: #e3ad7a; --t-lilla-velo: rgb(216 154 94 / 0.2); }
+:root[data-sec="rosso"] { --t-accento: #b3261e; --t-sec: #e8574f; --t-sec-rgb: 232 87 79; --t-lilla: #b3261e; --t-lilla-velo: rgb(232 87 79 / 0.2); }
+:root[data-tema="scuro"][data-sec="rosso"] { --t-accento: #ff8a82; --t-sec: #f0645c; --t-sec-rgb: 240 100 92; --t-lilla: #ff8a82; --t-lilla-velo: rgb(240 100 92 / 0.2); }
+:root[data-sec="lime"] { --t-accento: #4d6b00; --t-sec: #a6d12a; --t-sec-rgb: 166 209 42; --t-lilla: #4d6b00; --t-lilla-velo: rgb(166 209 42 / 0.2); }
+:root[data-tema="scuro"][data-sec="lime"] { --t-accento: #c3ee54; --t-sec: #b5e03a; --t-sec-rgb: 181 224 58; --t-lilla: #c3ee54; --t-lilla-velo: rgb(181 224 58 / 0.2); }

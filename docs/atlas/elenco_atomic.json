@@ -1,0 +1,281 @@
+[
+ {
+  "id": "atomic-modelcontextprotocol-sdk",
+  "npm": "@modelcontextprotocol/sdk",
+  "versione": null,
+  "categoria": "atomic-agent-dipendenza",
+  "descrizione": "Dipendenza dichiarata da Atomic Agent 0.7.0 (range ^1.32.1)",
+  "usi": "audit di Atomic Agent",
+  "stile": []
+ },
+ {
+  "id": "atomic-mozilla-readability",
+  "npm": "@mozilla/readability",
+  "versione": null,
+  "categoria": "atomic-agent-dipendenza",
+  "descrizione": "Dipendenza dichiarata da Atomic Agent 0.7.0 (range ^0.6.0)",
+  "usi": "audit di Atomic Agent",
+  "stile": []
+ },
+ {
+  "id": "atomic-types-marked",
+  "npm": "@types/marked",
+  "versione": null,
+  "categoria": "atomic-agent-dipendenza",
+  "descrizione": "Dipendenza dichiarata da Atomic Agent 0.7.0 (range ^5.0.2)",
+  "usi": "audit di Atomic Agent",
+  "stile": []
+ },
+ {
+  "id": "atomic-better-sqlite3",
+  "npm": "better-sqlite3",
+  "versione": null,
+  "categoria": "atomic-agent-dipendenza",
+  "descrizione": "Dipendenza dichiarata da Atomic Agent 0.7.0 (range ^12.9.0)",
+  "usi": "audit di Atomic Agent",
+  "stile": []
+ },
+ {
+  "id": "atomic-chokidar",
+  "npm": "chokidar",
+  "versione": null,
+  "categoria": "atomic-agent-dipendenza",
+  "descrizione": "Dipendenza dichiarata da Atomic Agent 0.7.0 (range ^5.0.0)",
+  "usi": "audit di Atomic Agent",
+  "stile": []
+ },
+ {
+  "id": "atomic-chromium-bidi",
+  "npm": "chromium-bidi",
+  "versione": null,
+  "categoria": "atomic-agent-dipendenza",
+  "descrizione": "Dipendenza dichiarata da Atomic Agent 0.7.0 (range ^15.0.0)",
+  "usi": "audit di Atomic Agent",
+  "stile": []
+ },
+ {
+  "id": "atomic-cli-highlight",
+  "npm": "cli-highlight",
+  "versione": null,
+  "categoria": "atomic-agent-dipendenza",
+  "descrizione": "Dipendenza dichiarata da Atomic Agent 0.7.0 (range ^2.1.11)",
+  "usi": "audit di Atomic Agent",
+  "stile": []
+ },
+ {
+  "id": "atomic-clipboardy",
+  "npm": "clipboardy",
+  "versione": null,
+  "categoria": "atomic-agent-dipendenza",
+  "descrizione": "Dipendenza dichiarata da Atomic Agent 0.7.0 (range ^5.3.1)",
+  "usi": "audit di Atomic Agent",
+  "stile": []
+ },
+ {
+  "id": "atomic-cron-parser",
+  "npm": "cron-parser",
+  "versione": null,
+  "categoria": "atomic-agent-dipendenza",
+  "descrizione": "Dipendenza dichiarata da Atomic Agent 0.7.0 (range ^5.5.0)",
+  "usi": "audit di Atomic Agent",
+  "stile": []
+ },
+ {
+  "id": "atomic-diff",
+  "npm": "diff",
+  "versione": null,
+  "categoria": "atomic-agent-dipendenza",
+  "descrizione": "Dipendenza dichiarata da Atomic Agent 0.7.0 (range ^9.0.0)",
+  "usi": "audit di Atomic Agent",
+  "stile": []
+ },
+ {
+  "id": "atomic-exceljs",
+  "npm": "exceljs",
+  "versione": null,
+  "categoria": "atomic-agent-dipendenza",
+  "descrizione": "Dipendenza dichiarata da Atomic Agent 0.7.0 (range ^4.4.0)",
+  "usi": "audit di Atomic Agent",
+  "stile": []
+ },
+ {
+  "id": "atomic-fast-xml-parser",
+  "npm": "fast-xml-parser",
+  "versione": null,
+  "categoria": "atomic-agent-dipendenza",
+  "descrizione": "Dipendenza dichiarata da Atomic Agent 0.7.0 (range ^5.7.1)",
+  "usi": "audit di Atomic Agent",
+  "stile": []
+ },
+ {
+  "id": "atomic-fuzzysort",
+  "npm": "fuzzysort",
+  "versione": null,
+  "categoria": "atomic-agent-dipendenza",
+  "descrizione": "Dipendenza dichiarata da Atomic Agent 0.7.0 (range ^3.1.0)",
+  "usi": "audit di Atomic Agent",
+  "stile": []
+ },
+ {
+  "id": "atomic-grammy",
+  "npm": "grammy",
+  "versione": null,
+  "categoria": "atomic-agent-dipendenza",
+  "descrizione": "Dipendenza dichiarata da Atomic Agent 0.7.0 (range ^1.42.0)",
+  "usi": "audit di Atomic Agent",
+  "stile": []
+ },
+ {
+  "id": "atomic-html-to-text",
+  "npm": "html-to-text",
+  "versione": null,
+  "categoria": "atomic-agent-dipendenza",
+  "descrizione": "Dipendenza dichiarata da Atomic Agent 0.7.0 (range ^10.0.1)",
+  "usi": "audit di Atomic Agent",
+  "stile": []
+ },
+ {
+  "id": "atomic-ink",
+  "npm": "ink",
+  "versione": null,
+  "categoria": "atomic-agent-dipendenza",
+  "descrizione": "Dipendenza dichiarata da Atomic Agent 0.7.0 (range ^7.0.1)",
+  "usi": "audit di Atomic Agent",
+  "stile": []
+ },
+ {
+  "id": "atomic-jszip",
+  "npm": "jszip",
+  "versione": null,
+  "categoria": "atomic-agent-dipendenza",
+  "descrizione": "Dipendenza dichiarata da Atomic Agent 0.7.0 (range ^3.10.1)",
+  "usi": "audit di Atomic Agent",
+  "stile": []
+ },
+ {
+  "id": "atomic-linkedom",
+  "npm": "linkedom",
+  "versione": null,
+  "categoria": "atomic-agent-dipendenza",
+  "descrizione": "Dipendenza dichiarata da Atomic Agent 0.7.0 (range ^0.18.12)",
+  "usi": "audit di Atomic Agent",
+  "stile": []
+ },
+ {
+  "id": "atomic-mammoth",
+  "npm": "mammoth",
+  "versione": null,
+  "categoria": "atomic-agent-dipendenza",
+  "descrizione": "Dipendenza dichiarata da Atomic Agent 0.7.0 (range ^1.12.0)",
+  "usi": "audit di Atomic Agent",
+  "stile": []
+ },
+ {
+  "id": "atomic-marked",
+  "npm": "marked",
+  "versione": null,
+  "categoria": "atomic-agent-dipendenza",
+  "descrizione": "Dipendenza dichiarata da Atomic Agent 0.7.0 (range ^18.0.2)",
+  "usi": "audit di Atomic Agent",
+  "stile": []
+ },
+ {
+  "id": "atomic-node-notifier",
+  "npm": "node-notifier",
+  "versione": null,
+  "categoria": "atomic-agent-dipendenza",
+  "descrizione": "Dipendenza dichiarata da Atomic Agent 0.7.0 (range ^10.0.1)",
+  "usi": "audit di Atomic Agent",
+  "stile": []
+ },
+ {
+  "id": "atomic-pdfjs-dist",
+  "npm": "pdfjs-dist",
+  "versione": null,
+  "categoria": "atomic-agent-dipendenza",
+  "descrizione": "Dipendenza dichiarata da Atomic Agent 0.7.0 (range ^4.10.38)",
+  "usi": "audit di Atomic Agent",
+  "stile": []
+ },
+ {
+  "id": "atomic-playwright-core",
+  "npm": "playwright-core",
+  "versione": null,
+  "categoria": "atomic-agent-dipendenza",
+  "descrizione": "Dipendenza dichiarata da Atomic Agent 0.7.0 (range ^1.59.1)",
+  "usi": "audit di Atomic Agent",
+  "stile": []
+ },
+ {
+  "id": "atomic-posthog-node",
+  "npm": "posthog-node",
+  "versione": null,
+  "categoria": "atomic-agent-dipendenza",
+  "descrizione": "Dipendenza dichiarata da Atomic Agent 0.7.0 (range ^5.40.0)",
+  "usi": "audit di Atomic Agent",
+  "stile": []
+ },
+ {
+  "id": "atomic-react",
+  "npm": "react",
+  "versione": null,
+  "categoria": "atomic-agent-dipendenza",
+  "descrizione": "Dipendenza dichiarata da Atomic Agent 0.7.0 (range ^19.2.5)",
+  "usi": "audit di Atomic Agent",
+  "stile": []
+ },
+ {
+  "id": "atomic-react-devtools-core",
+  "npm": "react-devtools-core",
+  "versione": null,
+  "categoria": "atomic-agent-dipendenza",
+  "descrizione": "Dipendenza dichiarata da Atomic Agent 0.7.0 (range ^6.1.2)",
+  "usi": "audit di Atomic Agent",
+  "stile": []
+ },
+ {
+  "id": "atomic-tar-stream",
+  "npm": "tar-stream",
+  "versione": null,
+  "categoria": "atomic-agent-dipendenza",
+  "descrizione": "Dipendenza dichiarata da Atomic Agent 0.7.0 (range ^3.1.8)",
+  "usi": "audit di Atomic Agent",
+  "stile": []
+ },
+ {
+  "id": "atomic-turndown",
+  "npm": "turndown",
+  "versione": null,
+  "categoria": "atomic-agent-dipendenza",
+  "descrizione": "Dipendenza dichiarata da Atomic Agent 0.7.0 (range ^7.2.4)",
+  "usi": "audit di Atomic Agent",
+  "stile": []
+ },
+ {
+  "id": "atomic-undici",
+  "npm": "undici",
+  "versione": null,
+  "categoria": "atomic-agent-dipendenza",
+  "descrizione": "Dipendenza dichiarata da Atomic Agent 0.7.0 (range ^8.12.2)",
+  "usi": "audit di Atomic Agent",
+  "stile": []
+ },
+ {
+  "id": "atomic-word-extractor",
+  "npm": "word-extractor",
+  "versione": null,
+  "categoria": "atomic-agent-dipendenza",
+  "descrizione": "Dipendenza dichiarata da Atomic Agent 0.7.0 (range ^1.0.4)",
+  "usi": "audit di Atomic Agent",
+  "stile": []
+ },
+ {
+  "id": "atomic-yaml",
+  "npm": "yaml",
+  "versione": null,
+  "categoria": "atomic-agent-dipendenza",
+  "descrizione": "Dipendenza dichiarata da Atomic Agent 0.7.0 (range ^2.8.3)",
+  "usi": "audit di Atomic Agent",
+  "stile": []
+ }
+]

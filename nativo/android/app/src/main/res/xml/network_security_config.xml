@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Il Mac risponde su http dentro Tailscale (cifrato da Tailscale) o in casa: serve il testo in chiaro verso quegli indirizzi. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

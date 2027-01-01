@@ -1,0 +1,26 @@
+MONOS male — PROVENIENZA E LICENZA (bozza verificata il 2026-11-04)
+
+1. Modello base
+   File: Meshy_AI_Visor_Bot_20261104_animated_mixamo_All_animation.glb
+   Generato con Meshy (meshy.ai) dal piano GRATUITO -> licenza CC BY 4.0 (conferma di Valerio; coerente con le pagine di aiuto Meshy:
+   "Free plan: licensed under CC BY 4.0, uso commerciale consentito, obbligo di credito a Meshy").
+   Fonti: help.meshy.ai "Can I use my generated assets for commercial projects?" e
+   intercom.help/meshy/en "Can I Use Meshy Assets Commercially" / "What Is Included on the Free Plan".
+
+2. Obblighi CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+   - Credito: "Model created with Meshy - CC BY 4.0 License" nella descrizione del progetto / README / pagina prodotto.
+   - Indicare le modifiche: "Rimodellato da MONO: materiali, visiera/occhi, nuove animazioni, pesi di skinning; geometria invariata."
+   - Link alla licenza. Nessuna suggestione di approvazione da parte di Meshy.
+   - La CC BY 4.0 non e' ristretta: puoi usare anche commercialmente, ma NON puoi rivendicare il file come proprio con licenza diversa
+     sul modello base. Il codice MONO e' sotto la licenza proprietaria in LICENSE; il GLB (e derivati) resta CC BY 4.0 con attribuzione a Meshy.
+   - Se in futuro passi a un piano a pagamento, i modelli GIA' generati restano CC BY 4.0; solo i nuovi seguono il piano.
+     Per rimuovere l'obbligo di credito bisognerebbe rigenerare il modello su piano a pagamento.
+
+3. Contributi MONO (sopra il modello base)
+   - Materiale Satin/Liquid Glass Frost v1, 11 preset colore, split pelle/visiera, UV occhi, nuove animazioni corpo e occhi: opera di MONO / Valerio Falzone.
+   - Occhi: sagome SVG di Valerio (MONOS_OCCHI_BIANCHI_NATURALE.svg), derivate dalla Bible Card MONOS.
+   - 1 gen 2027: le 5 clip originali (libreria Mixamo applicata da Meshy) sono state TOLTE da monos_glass.glb e monos_lite.glb.
+     Walking e Running sono rifatte da zero; Gesti_parlando, Braccia_incrociate e Pensiero riusano clip MONO.
+
+4. Cose NON verificate (da fare prima del repo pubblico)
+   - Termini Meshy completi (ToS) oltre alle pagine di aiuto; archivio della pagina di licenza alla data di generazione.

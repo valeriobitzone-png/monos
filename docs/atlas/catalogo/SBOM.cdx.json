@@ -1,0 +1,1705 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.5",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-11-11T08:07:18.302Z",
+  "component": {
+   "type": "application",
+   "name": "monos-atlas-approvati"
+  }
+ },
+ "components": [
+  {
+   "type": "library",
+   "name": "border-beam",
+   "version": "1.4.1",
+   "purl": "pkg:npm/border-beam@1.4.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "205bcb525dfd319b3dc5622efbba65274891f7dfae3e7a684ab20c0c737866bd"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "react",
+   "version": "19.3.1",
+   "purl": "pkg:npm/react@19.3.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "56936913918dcf1f7a6fe58784e79df54b18200a88655ce809cf5e9c4ef871aa"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "react-dom",
+   "version": "19.3.1",
+   "purl": "pkg:npm/react-dom@19.3.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "8b49975821eec6311e00d2b3f4b8337923253c876517388a33f9839c61ab262e"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "scheduler",
+   "version": "0.28.0",
+   "purl": "pkg:npm/scheduler@0.28.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "302995d590e3c0a11eeb40d1d0f299c1df1800135d599d85cdd5faeb614f32d6"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "bot-avatars",
+   "version": "0.2.2",
+   "purl": "pkg:npm/bot-avatars@0.2.2",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "823fd9bdfd7a73cfc9306e177a4074a7ac84ccf02826317ee56385cf3382b649"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "img-fx",
+   "version": "0.5.1",
+   "purl": "pkg:npm/img-fx@0.5.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "402fff314be742294372c411a06d2cb8c756f3a711e49b875c548d26ef0a88bb"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "three",
+   "version": "0.187.0",
+   "purl": "pkg:npm/three@0.187.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "ff540832ded0cfe919764d24a3d88f3e2a05f23303f876423e4f893841e90728"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "konva",
+   "version": "10.9.1",
+   "purl": "pkg:npm/konva@10.9.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "e701d567c8e6dbf5802cb8b08610b18a40fc1d43e4f3fe13dc0003be80b525ae"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "liquid-gooey",
+   "version": "0.2.2",
+   "purl": "pkg:npm/liquid-gooey@0.2.2",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "8f5947a5c9194ee1a8bcf5cc204758cfdef8efedff6ba7ab272c8f4c6b7a1279"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "metal-fx",
+   "version": "2.0.11",
+   "purl": "pkg:npm/metal-fx@2.0.11",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "20659e26ee1e7e727a1c1f45671cae4d40f56e5402d9c7b4aca2776387696d82"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "motion",
+   "version": "14.12.0",
+   "purl": "pkg:npm/motion@14.12.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "6afb001d8bfcf38cd5cca420a720322e3e881c8d3b333f14373c5ed60b44c51e"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "tslib",
+   "version": "2.9.1",
+   "purl": "pkg:npm/tslib@2.9.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "0BSD"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "8092ae46b512c361b086443cc1b6ae94bfe2587b75034663e4b89d24ba40670a"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "framer-motion",
+   "version": "14.12.0",
+   "purl": "pkg:npm/framer-motion@14.12.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "f8d966a7b97437d1cbbca7053e7f133a9a023924908607b3f610c7ec798e367c"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "motion-dom",
+   "version": "14.12.0",
+   "purl": "pkg:npm/motion-dom@14.12.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "22ad3732af4ea7a3dacb8708b159e592954de8b529dca8b77dd762282b9e11b5"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "motion-utils",
+   "version": "14.7.0",
+   "purl": "pkg:npm/motion-utils@14.7.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "db32019752fde33b8db2e2d15261be5fd030774f0e4586e342f69171f7ac932c"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "react-konva",
+   "version": "19.3.2",
+   "purl": "pkg:npm/react-konva@19.3.2",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "35e0aa4c32a5d75adc0f317d28de8981732488ea7ec63e7f5f3723f9c6ea9d90"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "its-fine",
+   "version": "2.1.1",
+   "purl": "pkg:npm/its-fine@2.1.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "c178dee7b09aad3b44cd5ebd97a9c1afe03be8379862f70c83b90b4de2f9e885"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "react-reconciler",
+   "version": "0.34.0",
+   "purl": "pkg:npm/react-reconciler@0.34.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "71f0abf2a7a9a1da56e024027dd4e5e014e8f67050538a2ca953f3bfa34a0a8f"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "@types/react-reconciler",
+   "version": "0.34.0",
+   "purl": "pkg:npm/%40types/react-reconciler@0.34.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "194418c34511ee770c57fd9b0e9f7d4cae3774fd8cbe60c0661bf3ed7939b153"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "@types/react-reconciler",
+   "version": "0.28.9",
+   "purl": "pkg:npm/%40types/react-reconciler@0.28.9",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "032acc1deb78689706448688863c34920c06d9b954e1d5683017aab1da5a984d"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "@types/react",
+   "version": "19.3.0",
+   "purl": "pkg:npm/%40types/react@19.3.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "ffa77ffdbdc82e5f67a0fd74d750990375a7dfd8685ec7f10a27c0db128f7766"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "csstype",
+   "version": "3.2.3",
+   "purl": "pkg:npm/csstype@3.2.3",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "f3501f8ee1c73f7568fecb22c11231162c0467e59262461da5579519307427a3"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "recharts",
+   "version": "3.10.1",
+   "purl": "pkg:npm/recharts@3.10.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "c67f9683487503743c769b188e7bc89cfbe438fb963f01c3e67df6365eb045b1"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "clsx",
+   "version": "2.1.1",
+   "purl": "pkg:npm/clsx@2.1.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "6320104b491ca645120e8f99589ce663ff1fb337ba80066719a011bd95320303"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "immer",
+   "version": "11.2.10",
+   "purl": "pkg:npm/immer@11.2.10",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "f8184e2750790534d2faf01137b39133586ef2c14fa504ee82409568dbb0b32d"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "reselect",
+   "version": "5.2.0",
+   "purl": "pkg:npm/reselect@5.2.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "5bc689451f40937e96b1e0a807267e8836a4deb1e534a35f621f935584ad4721"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "es-toolkit",
+   "version": "1.53.2",
+   "purl": "pkg:npm/es-toolkit@1.53.2",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "6225104cf8cdbfc28dbc22d64aab556bfeef6fa8ad067623e10f2ea3d24614cd"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "react-redux",
+   "version": "9.3.1",
+   "purl": "pkg:npm/react-redux@9.3.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "cafd0c188ca611c8997f186e6573c906f1c413c1d023aa70f940578fa0404564"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "eventemitter3",
+   "version": "5.0.4",
+   "purl": "pkg:npm/eventemitter3@5.0.4",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "21d4a36175672b9e6640c39a68613af73f9a4c47a4a4da39993e8cd085564eb6"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "tiny-invariant",
+   "version": "1.3.3",
+   "purl": "pkg:npm/tiny-invariant@1.3.3",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "746a0b1c98dafa3f96769e200a23fd10dacece300b312d111d19bb65c85c3d48"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "victory-vendor",
+   "version": "37.4.1",
+   "purl": "pkg:npm/victory-vendor@37.4.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT + ISC + BSD-3-Clause"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "88a02457754df2c8c4d816a0d303babacb60824a76ea953a9fed6e262c5d50fa"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "@reduxjs/toolkit",
+   "version": "2.14.0",
+   "purl": "pkg:npm/%40reduxjs/toolkit@2.14.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "1e5a0946e81e9c365141d18c7067221b48ba66c6858d0a6e23296a31b095f82b"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "decimal.js-light",
+   "version": "2.5.1",
+   "purl": "pkg:npm/decimal.js-light@2.5.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "8787a0a31cffb73b5ae183a6c2567704c915ee2ae67a57876f640dd8d3c6e9c1"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "use-sync-external-store",
+   "version": "1.7.0",
+   "purl": "pkg:npm/use-sync-external-store@1.7.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "4f62a44660396a55417322fb0c71c14413b784192e4cd18acfec6bdf3157e359"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "react-is",
+   "version": "19.3.1",
+   "purl": "pkg:npm/react-is@19.3.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "2702e6e208fe9d1c34c59f4fba851dd664b39b24acaed7784846460a4e52d76f"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "@types/use-sync-external-store",
+   "version": "0.0.6",
+   "purl": "pkg:npm/%40types/use-sync-external-store@0.0.6",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "cb5d9d0fdab3037ebb6a035f3de4f14376310e41449a5b519aff8a198eae5357"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "d3-ease",
+   "version": "3.0.2",
+   "purl": "pkg:npm/d3-ease@3.0.2",
+   "licenses": [
+    {
+     "license": {
+      "id": "BSD-3-Clause"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "8c9a9f83a8184a22e166eab8f50f66bcf21399fff54410c202548a15fbe44ea9"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "d3-time",
+   "version": "3.1.1",
+   "purl": "pkg:npm/d3-time@3.1.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "ISC"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "1a81858956c04d88f06aca5afacc099d241828887d5a52fb4a69db285fdfe394"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "d3-array",
+   "version": "3.2.5",
+   "purl": "pkg:npm/d3-array@3.2.5",
+   "licenses": [
+    {
+     "license": {
+      "id": "ISC"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "90139c20a9a7678badb0ddeb9aafd504c935dc24f5a53c3e61ccf866e4479572"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "d3-scale",
+   "version": "4.0.3",
+   "purl": "pkg:npm/d3-scale@4.0.3",
+   "licenses": [
+    {
+     "license": {
+      "id": "ISC"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "08acf42ba283a2197ff1f35c2c644fdbbe902cae0a8ba478590e7d2bda6b7838"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "d3-shape",
+   "version": "3.2.1",
+   "purl": "pkg:npm/d3-shape@3.2.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "ISC"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "ed6cec23ab111571064f38e997fe9112d0fe5624629d9190eb227ffdb752d436"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "d3-timer",
+   "version": "3.0.2",
+   "purl": "pkg:npm/d3-timer@3.0.2",
+   "licenses": [
+    {
+     "license": {
+      "id": "ISC"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "94b4d053d0061bfb7a3461234a5a14d5b3200e6dbb28d148559ed91ba787661c"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "@types/d3-ease",
+   "version": "3.0.2",
+   "purl": "pkg:npm/%40types/d3-ease@3.0.2",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "774af5b0978c27bea8048512a103da7ccae1f74dbd45abc066cd6bd2015922cd"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "@types/d3-time",
+   "version": "3.0.4",
+   "purl": "pkg:npm/%40types/d3-time@3.0.4",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "5094327f228e2a2d010edb087b920b87a1363fedd2a7836ab012589a8231d313"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "d3-interpolate",
+   "version": "3.0.2",
+   "purl": "pkg:npm/d3-interpolate@3.0.2",
+   "licenses": [
+    {
+     "license": {
+      "id": "ISC"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "cd6a0769a2cef69ae18191750f5ea927c5aefc817e74d4d57866c98642ed0de9"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "@types/d3-array",
+   "version": "3.2.2",
+   "purl": "pkg:npm/%40types/d3-array@3.2.2",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "a08744f78ca2ffc4ce3fbdbedb17db9fac85dd1d3d67e33800e2e2d0859da0a0"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "@types/d3-scale",
+   "version": "4.0.9",
+   "purl": "pkg:npm/%40types/d3-scale@4.0.9",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "0b14f6c961064f7890e02991393f88bf35b804737f844da73083535dd0c5c13c"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "@types/d3-shape",
+   "version": "3.2.0",
+   "purl": "pkg:npm/%40types/d3-shape@3.2.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "26b30bf38b74ea54a2baa95c30d641dbf2fc5e2fed27bab4313ff5c1770c59cb"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "@types/d3-timer",
+   "version": "3.0.2",
+   "purl": "pkg:npm/%40types/d3-timer@3.0.2",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "ecb68f05d34ecabb443cf14de5ef9ab675d5f32f3e6dcadda25ae9191cf5b7ad"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "@types/d3-interpolate",
+   "version": "3.0.4",
+   "purl": "pkg:npm/%40types/d3-interpolate@3.0.4",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "1600127c3e338461c6fa93fb88f5438151041f56ec4b40cdbb07c0ab3e5c4217"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "redux",
+   "version": "5.0.1",
+   "purl": "pkg:npm/redux@5.0.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "adacd4f8a377e638a3feb568e45e8b8ff22c926516941db25b1acfc34d94398b"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "reselect",
+   "version": "5.3.0",
+   "purl": "pkg:npm/reselect@5.3.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "ea86f81f20f5706799f436090d4e77e8bd6c16c85917b0553d0be4f6685b30a1"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "redux-thunk",
+   "version": "3.1.0",
+   "purl": "pkg:npm/redux-thunk@3.1.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "7224bef7482f67d35985ebd0bc3cacb72d34c6489cf166498da7208cb3f935e6"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "@standard-schema/spec",
+   "version": "1.1.0",
+   "purl": "pkg:npm/%40standard-schema/spec@1.1.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "a7cb7268be280ab518d450f8c3b07c86f23417225c0ab53691ed59b3067cceaf"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "@standard-schema/utils",
+   "version": "0.3.0",
+   "purl": "pkg:npm/%40standard-schema/utils@0.3.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "b3dc5850b2debe2ef2eda131c6aa0e5c2528cb766130e144d72343298abe4adc"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "internmap",
+   "version": "2.0.3",
+   "purl": "pkg:npm/internmap@2.0.3",
+   "licenses": [
+    {
+     "license": {
+      "id": "ISC"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "39d1936831a4d3f2bd6e088db28a10de4458d823f652c36b2c808bf5b978c48d"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "d3-format",
+   "version": "3.1.3",
+   "purl": "pkg:npm/d3-format@3.1.3",
+   "licenses": [
+    {
+     "license": {
+      "id": "ISC"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "ea7eb24446771f1c68657185b831b4e0aa157b92adc5b9bb19bbe5cfcb7e30bb"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "d3-time-format",
+   "version": "4.1.1",
+   "purl": "pkg:npm/d3-time-format@4.1.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "ISC"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "56daddd64407ca6e6631d13e16618e17b077fbd5e2a35df6994206c6dce2650d"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "d3-path",
+   "version": "3.1.1",
+   "purl": "pkg:npm/d3-path@3.1.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "ISC"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "024de6799bd2b8005f7ce4e3f32eec9cd019d7fc2489776c57b863d07cdb8fb1"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "d3-color",
+   "version": "3.1.1",
+   "purl": "pkg:npm/d3-color@3.1.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "ISC"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "a1a3e15ea444d7af2f54c890f24afd07f71d3804852e0cd95de3865529eff607"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "@types/d3-path",
+   "version": "3.1.1",
+   "purl": "pkg:npm/%40types/d3-path@3.1.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "183820edea912d644ccfee38570482991eacc7fec71a93fe793d2e75d06c368f"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "@types/d3-color",
+   "version": "3.1.3",
+   "purl": "pkg:npm/%40types/d3-color@3.1.3",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "ca73ea290f4a58c9ae961e0abb5c6a42d7c90cc720cd855758d4b1b636ff6792"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "roughjs",
+   "version": "4.6.6",
+   "purl": "pkg:npm/roughjs@4.6.6",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "373873b2c3f1b7ddba878525c774816057c5818029780c7fba081f06018ba78c"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "hachure-fill",
+   "version": "0.5.2",
+   "purl": "pkg:npm/hachure-fill@0.5.2",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "d816b83fea8b39161ef35c46f5080a0a7e406dce39ebf26f1ec8a1daea06a837"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "path-data-parser",
+   "version": "0.1.0",
+   "purl": "pkg:npm/path-data-parser@0.1.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "09be555fc313a8e831b55d4cc727699655f5c224fde2d8062f3f52bc9386d3b0"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "points-on-curve",
+   "version": "0.2.0",
+   "purl": "pkg:npm/points-on-curve@0.2.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "adc00f4d5ae800c315aea316822fb6f8dd4529f76107facbdccf356372e5ddbf"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "points-on-path",
+   "version": "0.2.1",
+   "purl": "pkg:npm/points-on-path@0.2.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "eb57ddbb156d4e73cbc8d9416e1b666ace0d8abf9dc783f8c934ab63dbae6e44"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "@tabler/icons-react",
+   "version": "3.51.0",
+   "purl": "pkg:npm/%40tabler/icons-react@3.51.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "c0463f30642530cab253000bd36748b5a7bbcbb494dc434c27cefd222b78d3cc"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "@tabler/icons",
+   "version": "3.51.0",
+   "purl": "pkg:npm/%40tabler/icons@3.51.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "b30108713d3fa60aee862c2a133225da8e0f309be0708fe2925763ff810c766c"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "@tanstack/react-table",
+   "version": "9.3.1",
+   "purl": "pkg:npm/%40tanstack/react-table@9.3.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "1065d9ce5603ff52b7207dacea492bc7eb4ed95b56dbcee903eb0a4efd32e3aa"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "@tanstack/table-core",
+   "version": "9.3.1",
+   "purl": "pkg:npm/%40tanstack/table-core@9.3.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "719995a9db209370ab724d3ea9d56cc3156ceeba9fba42fc5979c49babc254fb"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "@tanstack/react-store",
+   "version": "0.11.2",
+   "purl": "pkg:npm/%40tanstack/react-store@0.11.2",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "f8291546f1e0e491d8443685f75c9d28493d95747420b7e8880d88c7dd64e342"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "@tanstack/store",
+   "version": "0.11.2",
+   "purl": "pkg:npm/%40tanstack/store@0.11.2",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "4472c964bf8a872bfe518f647a425e5ea1cef1eb88402a30f77a229f018aaa14"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "thinking-orbs",
+   "version": "0.3.2",
+   "purl": "pkg:npm/thinking-orbs@0.3.2",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "2032b34cf1c336c395c65d46803eb5830b7e79064986ccde5c7308fdb4a43080"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "uplot",
+   "version": "1.6.32",
+   "purl": "pkg:npm/uplot@1.6.32",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "4b8a8191e425658e3ea8c8c1314b0fc679c861ee3a1af2b20c7b16ba50b5133d"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "voice-glow",
+   "version": "0.3.0",
+   "purl": "pkg:npm/voice-glow@0.3.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "0849c41c1ca61f5157d5f192da7304c3eadd686885ba6c0a672931fa98b049fd"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "@xyflow/react",
+   "version": "12.12.1",
+   "purl": "pkg:npm/%40xyflow/react@12.12.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "ffd8b20eff216cebc74bb73611f3885b88a9c489aba272d74d89440ce3c06e05"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "zustand",
+   "version": "4.5.7",
+   "purl": "pkg:npm/zustand@4.5.7",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "5240b7736397aa0e8442d290dea0ce7a6dd324c986e1a8644ff91bf61864e863"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "classcat",
+   "version": "5.0.5",
+   "purl": "pkg:npm/classcat@5.0.5",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "e0968992357c1ce4d0ab183986debed34971aff8a440338f0ea8a5b5ed04ed24"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "@xyflow/system",
+   "version": "0.0.84",
+   "purl": "pkg:npm/%40xyflow/system@0.0.84",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "5075d715591b01813c8aaceb44957aa20be6e095246792573d7a55d51effddec"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "d3-drag",
+   "version": "3.0.1",
+   "purl": "pkg:npm/d3-drag@3.0.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "ISC"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "eba2676ca8fa25c2e75da5db59dafe83b7e830f8bd6729a0994b6560763f6e63"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "d3-zoom",
+   "version": "3.0.1",
+   "purl": "pkg:npm/d3-zoom@3.0.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "ISC"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "07d5a89d19dca1c4b996fc60865d8b0da1d8dca8e0f7fa09f49e38e02fd11982"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "d3-selection",
+   "version": "3.0.1",
+   "purl": "pkg:npm/d3-selection@3.0.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "ISC"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "d0662f266b67486711eed5a3dabac99b866d9bb944aebd077afddbe2be9e40bd"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "@types/d3-drag",
+   "version": "3.0.7",
+   "purl": "pkg:npm/%40types/d3-drag@3.0.7",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "4e8144e5a8b1d065aa9dbee8f7b4abb23c35fa5c957e6145f650bf00824c0244"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "@types/d3-zoom",
+   "version": "3.0.9",
+   "purl": "pkg:npm/%40types/d3-zoom@3.0.9",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "8588fda0fb1e2838eb9a59909969089d3a48f3fe21af28c48cd24ee9d3d6b830"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "@types/d3-selection",
+   "version": "3.0.12",
+   "purl": "pkg:npm/%40types/d3-selection@3.0.12",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "0f7766ed092c86906a939c586297d2ad13390822a1b467f4cc2b6ba5b8a244a8"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "@types/d3-transition",
+   "version": "3.0.9",
+   "purl": "pkg:npm/%40types/d3-transition@3.0.9",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "c2bb47a6737215473c81785812e5af1c354dbc5a2e0739a554b36fdbb10c30db"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "d3-dispatch",
+   "version": "3.0.2",
+   "purl": "pkg:npm/d3-dispatch@3.0.2",
+   "licenses": [
+    {
+     "license": {
+      "id": "ISC"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "a7761dc785dd08d6b3c57c92bb245b581cfe36e6a581687142a2b6f3df104b23"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "d3-transition",
+   "version": "3.0.2",
+   "purl": "pkg:npm/d3-transition@3.0.2",
+   "licenses": [
+    {
+     "license": {
+      "id": "ISC"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "64b03c10295a81208cc1c6185b1cafb4817446d94e3c945fc28b68f959d42726"
+    }
+   ]
+  }
+ ]
+}

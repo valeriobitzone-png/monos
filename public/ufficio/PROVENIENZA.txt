@@ -1,0 +1,9 @@
+three.js (MIT) — three/ (build + addons usati)
+MONOS: vedi ../monos/PROVENIENZA.txt (Meshy; skin e occhi di MONO).
+Braccio robotico: Meshy_AI_Luminous_Robotic_Arm_20261103_character.glb (generato con Meshy dall'utente, rigging Meshy). Animazioni, varianti colore e texture ridotte a 1024 px: lavoro di Claude per MONO. Piano Meshy usato: da compilare (se gratuito, CC BY 4.0 con credito a Meshy).
+Tavolo: forme ispirate al concept dell'utente (immagine allegata); geometria scritta in codice. Il GLB Meshy del tavolo NON è usato.
+Cupola, device, finestre: codice nostro.
+
+10 nov 2026 — monos_glass.glb, monos_lite.glb e arm_anim.glb sono compressi (meshopt, animazioni ricampionate, texture del braccio in WebP)
+con scripts/comprimi_modelli.mjs. Forma invariata: posizioni dei vertici identiche. Gli originali stanno in archivio/modelli_originali_9nov2026/.
+L'app 2D legge lo stesso ufficio/monos_lite.glb (la copia in public/monos è stata tolta).
