@@ -1,5 +1,7 @@
 # The Monos (MONOS)
 
+![MONOS: assistenti personali, sui tuoi dispositivi](docs/media/copertina.png)
+
 [![CI](https://github.com/valeriobitzone-png/monos/actions/workflows/ci.yml/badge.svg)](https://github.com/valeriobitzone-png/monos/actions/workflows/ci.yml)
 
 MONOS è uno spazio di lavoro con assistenti personali, i «MONOS»: ognuno ha nome, colore, carattere e un modello collegato. Gira nel browser, come app per macOS e Android, e ha un launcher Android per tablet con un'app compagna per il telefono. L'interfaccia è in italiano, con traduzioni in altre lingue.
@@ -7,6 +9,20 @@ MONOS è uno spazio di lavoro con assistenti personali, i «MONOS»: ognuno ha n
 È un progetto in sviluppo: alcune parti sono complete e provate, altre sono abbozzi. I modelli di intelligenza non sono inclusi: colleghi tu un servizio o un server locale.
 
 **Licenza:** gratuito per chiunque, solo per uso personale e non commerciale. Non si può vendere né rivendere, e non si può ridistribuire, modificare o riusare in altri prodotti senza permesso. Vale il testo di [LICENSE](LICENSE) (source-available, non open source). Le componenti di terze parti restano sotto le loro licenze (vedi [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)).
+
+## Come si presenta
+
+La schermata «Oggi», con i tuoi MONOS:
+
+![La schermata Oggi di MONOS](docs/media/oggi.jpg)
+
+L'Ufficio 3D:
+
+![L'Ufficio 3D con i MONOS attorno al tavolo](docs/media/ufficio.jpg)
+
+Lo Studio 3D, con un modello in vista esplosa:
+
+![Lo Studio 3D con un modello scomposto nelle sue parti](docs/media/studio.jpg)
 
 ## Le parti
 
